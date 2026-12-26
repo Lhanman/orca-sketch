@@ -1,0 +1,12 @@
+{
+  "name": "orca-sketch",
+  "version": "1.0.0",
+  "description": "按需加载手绘图文和技术文档偏好",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Orca 手绘图文",
+    "shortDescription": "图片、图表、讲义和技术文档按需读取对应模板",
+    "category": "Productivity",
+    "brandColor": "#176B59"
+  }
+}
